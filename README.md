@@ -1,3 +1,3 @@
-# wpservice
+# WPSERVICE LAB
 
-wpservicelab.com
+<a href="https://wpservicelab.com/">WordPress done right - fixed, migrated, restored, maintained.</a>
